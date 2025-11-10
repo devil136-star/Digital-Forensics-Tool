@@ -1,6 +1,16 @@
 # Digital Forensics Tool
 
 A comprehensive Python-based digital forensics tool that automates basic digital forensic tasks including file hash calculation, metadata extraction, and timeline generation.
+## Screenshots
+![Description]
+<img width="1920" height="1080" alt="Screenshot 2025-11-10 221434" src="https://github.com/user-attachments/assets/138193a4-7f35-435e-93a0-0b47c3387ee6" />
+
+<img width="1920" height="1080" alt="Screenshot 2025-11-10 221455" src="https://github.com/user-attachments/assets/5698698d-b294-4611-8fec-0ed3f4b82f01" />
+
+<img width="1920" height="1080" alt="Screenshot 2025-11-10 221702" src="https://github.com/user-attachments/assets/01b874ac-6cc3-4108-a4a7-7ee28dc2b5da" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2025-11-10 221410" src="https://github.com/user-attachments/assets/d8e70936-d711-40e2-b483-7ca45a26c0c5" />
 
 ## Features
 
@@ -216,4 +226,5 @@ Built with Python and tkinter for the GUI. Uses various open-source libraries fo
 ---
 
 **Note**: This tool is designed for legitimate digital forensics and security analysis purposes. Always ensure you have proper authorization before analyzing files or systems.
+
 
